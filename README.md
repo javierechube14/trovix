@@ -6,6 +6,8 @@
 
 Trovix is the public communication layer of my sociology and social-data research. Each short video or carousel starts from a full study — survey microdata, digital trace data or comment corpora — and translates its findings for a non-specialist audience, keeping the evidence, the uncertainty and the limits of what the data can say.
 
+Content is published in Spanish for a Spanish-speaking audience; this repository documents the project in English.
+
 🌐 Website: https://trovix-datos.netlify.app  
 📸 Instagram: https://www.instagram.com/ertrovix  
 🎵 TikTok: https://www.tiktok.com/@ertrovix
