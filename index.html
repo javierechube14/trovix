@@ -4,39 +4,83 @@
 <meta name="description" content="Trovix te cuenta fenómenos sociales con datos: manosfera, amor y apps de citas, vivienda, empleo joven y desigualdad digital. Estudios de Javier Echube Bestue.">
 <meta property="og:title" content="Trovix · Sociología con datos">
 <meta property="og:description" content="Fenómenos sociales contados con datos. Estudios completos detrás de cada vídeo.">
-<meta property="og:image" content="https://javierechube14.github.io/trovix/trovix.jpg">
-<meta property="og:url" content="https://javierechube14.github.io/trovix/">
+<meta property="og:image" content="https://trovix-datos.netlify.app/trovix.jpg">
+<meta property="og:url" content="https://trovix-datos.netlify.app/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Helvetica,Arial,sans-serif;color:#141414;background:#f4ecd9;background-image:radial-gradient(circle at 15% 10%,rgba(212,42,42,.12),transparent 40%),radial-gradient(circle at 85% 30%,rgba(0,119,182,.14),transparent 45%),radial-gradient(circle at 50% 90%,rgba(233,164,0,.16),transparent 50%)}
-main{max-width:680px;margin:0 auto;padding:36px 18px 48px}
+*{box-sizing:border-box}body{margin:0;font-family:'Caveat',cursive;font-size:1.45rem;line-height:1.25;color:#141414;background:#f6efdd;background-image:url("fondo.jpg"),repeating-linear-gradient(0deg,rgba(20,20,20,.025) 0 1px,transparent 1px 26px),radial-gradient(circle at 15% 10%,rgba(212,42,42,.12),transparent 40%),radial-gradient(circle at 85% 30%,rgba(0,119,182,.14),transparent 45%),radial-gradient(circle at 50% 90%,rgba(233,164,0,.16),transparent 50%)}
+body{background-size:cover,auto,auto,auto,auto;background-attachment:fixed,scroll,scroll,scroll,scroll;background-position:center} main{max-width:680px;margin:0 auto;padding:36px 18px 48px;background:rgba(246,239,221,.78)}
 .hero{text-align:center}
 .hero img.avatar{width:190px;height:190px;object-fit:cover;border-radius:50%;border:5px solid #141414;box-shadow:8px 8px 0 #d42a2a}
 .crown{font-size:2.2rem;color:#e9a400;text-shadow:2px 2px 0 #141414;line-height:1}
-h1{font-family:Georgia,serif;font-size:3.4rem;letter-spacing:.04em;margin:.1em 0 0;text-transform:uppercase}
+h1{font-family:'Permanent Marker',Georgia,serif;transform:rotate(-2deg);text-shadow:3px 3px 0 rgba(233,164,0,.55);font-size:3.4rem;letter-spacing:.04em;margin:.1em 0 0;text-transform:uppercase}
 h1 .x{color:#d42a2a}
-.tag{font-size:1.15rem;font-weight:700;margin:.4em 0}
+.tag{font-family:'Caveat',cursive;font-size:1.9rem;font-weight:700;margin:.2em 0;transform:rotate(-1deg)} .tag mark{background:linear-gradient(transparent 55%,rgba(233,164,0,.75) 55%);padding:0 .15em}
 .sub{color:#444;max-width:520px;margin:0 auto}
 .arrow{font-size:1.6rem;color:#0077b6;font-weight:900}
-h2{font-family:Georgia,serif;text-transform:uppercase;letter-spacing:.06em;margin:38px 0 14px;border-bottom:4px solid #141414;padding-bottom:6px}
-a.card{display:flex;gap:14px;align-items:center;background:#fffdf6;border:3px solid #141414;border-radius:14px;padding:12px;margin:14px 0;text-decoration:none;color:#141414;box-shadow:6px 6px 0 rgba(20,20,20,.85)}
+h2{font-family:'Permanent Marker',Georgia,serif;transform:rotate(-1deg);text-transform:uppercase;letter-spacing:.06em;margin:38px 0 14px;border-bottom:4px solid #141414;padding-bottom:6px}
+a.card{display:flex;transform:rotate(-.4deg);transition:transform .15s} a.card:nth-of-type(even){transform:rotate(.5deg)} a.card:hover{transform:rotate(0) scale(1.015)} a.card{gap:14px;align-items:center;background:#fffdf6;border:3px solid #141414;border-radius:14px;padding:12px;margin:14px 0;text-decoration:none;color:#141414;box-shadow:6px 6px 0 rgba(20,20,20,.85)} a.card:nth-of-type(3n){box-shadow:6px 6px 0 #d42a2a} a.card:nth-of-type(3n+1){box-shadow:6px 6px 0 #0077b6} a.card:nth-of-type(3n+2){box-shadow:6px 6px 0 #e9a400}
 a.card img{width:104px;height:64px;object-fit:cover;border-radius:8px;border:2px solid #141414;flex:none}
-a.card b{display:block;font-size:1.05rem}
-a.card span{color:#555;font-size:.92rem}
+a.card b{display:block;font-size:1.5rem;line-height:1.1}
+a.card span{color:#444;font-size:1.25rem;line-height:1.15}
 a.card .go{margin-left:auto;font-size:1.5rem;font-weight:900;color:#d42a2a}
 footer{text-align:center;color:#555;margin-top:40px;font-size:.95rem}
 footer a{color:#141414;font-weight:700}
 .scribble{color:#0077b6;font-weight:900;letter-spacing:.3em;text-align:center}
+.panel{background:#fffdf6;border:3px solid #141414;border-radius:14px;padding:18px;margin:14px 0;box-shadow:6px 6px 0 #e9a400;line-height:1.55}
+.panel p{margin:.4em 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.step{background:#fffdf6;border:3px solid #141414;border-radius:12px;padding:12px 6px;text-align:center;font-weight:900;box-shadow:4px 4px 0 #0077b6}
+.step small{display:block;font-weight:400;color:#555;margin-top:4px}
+.sections{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.section{background:#fffdf6;border:3px solid #141414;border-radius:14px;padding:14px;box-shadow:5px 5px 0 #d42a2a;display:flex;align-items:center;gap:12px}.section .txt{flex:1}
+.section b{font-size:1.5rem;line-height:1.1}.section span{display:block;color:#555;margin-top:4px}.section .icon{order:2;margin-left:auto;font-size:3rem;line-height:1;display:block;flex:none;filter:drop-shadow(3px 3px 0 rgba(233,164,0,.8))}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.stat{background:#141414;color:#fffdf6;border:3px solid #141414;border-radius:14px;padding:16px;text-align:center;box-shadow:5px 5px 0 #e9a400}
+.stat b{display:block;font-size:2.2rem;color:#e9a400}.stat span{font-size:1.2rem;line-height:1.15}
+@media(max-width:520px){.steps{grid-template-columns:1fr 1fr}.sections,.stats{grid-template-columns:1fr}}
+@media(max-width:700px){body{background-size:560px auto,auto,auto,auto,auto;background-repeat:repeat-y,repeat,repeat,repeat,repeat;background-attachment:scroll;background-position:top center}main{background:rgba(246,239,221,.55);padding:28px 14px 44px}}
 </style></head><body><main>
 <div class="hero">
-<div class="crown">♛</div>
+<div class="crown">♛ &nbsp;♕&nbsp; ♛</div>
 <img class="avatar" src="trovix.jpg" alt="Trovix">
 <h1>Trovi<span class="x">x</span></h1>
-<p class="tag">Sociología con datos, contada como se habla.</p>
-<p class="sub">Fenómenos que ves cada día en tu pantalla, explicados sin humo y con pruebas. Detrás de cada vídeo hay un estudio completo: aquí los tienes.</p>
+<p class="tag">Lo que nadie te cuenta, <mark>contado como se habla</mark>.</p>
+<p class="sub">El agente de un investigador, encargado de hacer sus estudios más amenos sin quitarles lo importante.</p>
 <p class="arrow">↓ ↓ ↓</p>
 </div>
+<h2>¿Quién es Trovix?</h2>
+<div class="panel">
+<p>Soy Trovix, el agente de un investigador que me encargó una misión: hacer sus estudios más amenos sin quitarles lo importante.</p>
+<p>Él analiza comentarios, encuestas y datos de la vida real. Yo cojo lo que encuentra y te lo cuento como se habla: sin tecnicismos innecesarios, con ejemplos que reconoces y con la pregunta que queda después de ver el dato.</p>
+<p><strong>Lo que nadie te cuenta, contado como se habla. 👑</strong></p>
+</div>
+<h2>Cómo trabajo</h2>
+<div class="panel"><p>Cada publicación empieza con algo que ves cada día. Después viene la pregunta, los datos y lo que esos datos permiten decir… y también lo que no permiten decir. Sin vender humo.</p></div>
+<div class="steps">
+<div class="step">👀 Lo ves<small>algo de tu día a día</small></div>
+<div class="step">❓ Lo pregunto<small>qué está pasando aquí</small></div>
+<div class="step">📊 Lo mido<small>comentarios, encuestas, datos</small></div>
+<div class="step">👑 Te lo cuento<small>como se habla</small></div>
+</div>
+<h2>Las secciones</h2>
+<div class="sections">
+<div class="section"><span class="icon">👑📖</span><div class="txt"><b>Autores con corona</b><span>Quién lo pensó.</span></div></div>
+<div class="section"><span class="icon">🏷️👑</span><div class="txt"><b>Conceptos con corona</b><span>Cómo se llama.</span></div></div>
+<div class="section"><span class="icon">📊👑</span><div class="txt"><b>Datos 👑</b><span>Cómo lo sabemos.</span></div></div>
+<div class="section"><span class="icon">🗂️👑</span><div class="txt"><b>Estudios</b><span>El trabajo completo detrás de cada vídeo.</span></div></div>
+</div>
+<h2>Detrás de cada publicación</h2>
+<div class="stats">
+<div class="stat"><b>1.658</b><span>comentarios analizados en el estudio de la manosfera</span></div>
+<div class="stat"><b>5.007</b><span>personas en el estudio del amor, el consumo y las apps de citas</span></div>
+<div class="stat"><b>5.024</b><span>personas en el estudio de la vivienda</span></div>
+<div class="stat"><b>226.000</b><span>observaciones de empleo joven en 23 trimestres de la EPA</span></div>
+<div class="stat"><b>26.862</b><span>viviendas en la muestra de desigualdad digital</span></div>
+</div>
+<p class="scribble"># # # ♛ # # #</p>
 <h2>Investigaciones</h2>
 <a class="card" href="https://javierechube14.github.io/youtube-manosphere-digital-sociology/">
 <img src="https://javierechube14.github.io/youtube-manosphere-digital-sociology/cover.jpg" alt="">
@@ -54,6 +98,7 @@ footer a{color:#141414;font-weight:700}
 <img src="https://javierechube14.github.io/ine-tich-2026-ecommerce/cover.jpg" alt="">
 <div><b>Desigualdad digital</b><span>Quién compra, quién se queda fuera y quién usa la IA en España.</span></div><div class="go">→</div></a>
 
+<p class="scribble">✕ ♛ ✕ ♛ ✕</p>
 <h2>Herramientas</h2>
 <a class="card" href="https://javierechube14.github.io/survey-data-quality-audit/">
 <img src="https://javierechube14.github.io/survey-data-quality-audit/cover.jpg" alt="">
